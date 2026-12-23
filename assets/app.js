@@ -1,5 +1,5 @@
 // Shell: login, layout e rota única (somente consulta, sem criar/editar/excluir).
-import { sb, sair, sessao, meuPerfil, entrar, minhasPermissoes } from './api.js?v=20261210a';
+import { sb, sair, sessao, meuPerfil, entrar, minhasPermissoes } from './api.js?v=20261223j';
 import { SISTEMA } from './config.js?v=20261210a';
 import * as ui from './ui.js?v=20261210a';
 import * as tela from './views/tela.js?v=20261210a';
